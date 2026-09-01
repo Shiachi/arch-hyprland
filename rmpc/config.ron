@@ -20,8 +20,8 @@
     select_current_song_on_change: true,
     center_current_song_on_change: true,
     ignore_leading_the: false,
-    browser_song_sort: [Disc, Track, Artist, Title],
-    directories_sort: SortFormat(group_by_type: true, reverse: false),
+    browser_song_sort: [Album, Disc, Track, Artist, Title],
+    directories_sort: SortFormat(group_by_type: false, reverse: false),
     album_art: (
         method: Kitty,
         max_size_px: (width: 0, height: 0),
