@@ -14,8 +14,11 @@ hl.env("QT_QPA_PLATFORM", "wayland")
 hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
 hl.env("XDG_MENU_PREFIX", "plasma-")
 
-hl.env("XCURSOR_SIZE", "24")
-hl.env("HYPRCURSOR_SIZE", "24")
+-- Cursor
+hl.env("XCURSOR_THEME", "scm-elaina-3c6a9c9f")
+hl.env("XCURSOR_SIZE", "32")
+hl.env("HYPRCURSOR_THEME", "scm-elaina-3c6a9c9f")
+hl.env("HYPRCURSOR_SIZE", "32")
 hl.env("WLR_NO_HARDWARE_CURSORS", "1")
 
 -- window rules
