@@ -1,9 +1,9 @@
 -- monitor
-local monitor_1 = "desc:LG Electronics LG FULL HD 0x01010101"
-local monitor_2 = "desc:LG Electronics LG FULL HD 707NTWGAZ337"
+local monitor_1 = "DP-2"
+local monitor_2 = "HDMI-A-2"
 
-hl.monitor({ output = "desc:LG Electronics LG FULL HD 0x01010101"  , mode = "1920x1080@74.97", position = "0x0", scale = 1 })
-hl.monitor({ output = "desc:LG Electronics LG FULL HD 707NTWGAZ337", mode = "1920x1080@60.00", position = "1920x0", scale = 1 })
+hl.monitor({ output = monitor_1, mode = "1920x1080@60.00", position = "0x0", scale = 1 })
+hl.monitor({ output = monitor_2, mode = "1920x1080@60.00", position = "1920x0", scale = 1 })
 
 -- windows and workspaces
 for i = 1, 9, 2 do
