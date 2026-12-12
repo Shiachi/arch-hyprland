@@ -15,7 +15,7 @@
     "errorForeground": "{{colors.on_error.default.hex}}",
     "success": "{{colors.inverse_primary.default.hex}}",
     "warning": "{{colors.tertiary.default.hex}}",
-    "syntax.comment": "{{colors.on_surface_variant.default.hex}}", 
+    "syntax.comment": "{{colors.on_surface_variant.default.hex}}",
     "syntax.string": "{{colors.tertiary.default.hex}}",
     "syntax.keyword": "{{colors.primary.default.hex}}",
     "syntax.variable": "{{colors.on_surface.default.hex}}",
@@ -53,7 +53,6 @@
   },
   "editor.semanticHighlighting.enabled": true,
   "window.dialogStyle": "custom",
-  
   "editor.formatOnSave": true,
   "editor.smoothScrolling": true,
   "editor.cursorSmoothCaretAnimation": "on",
@@ -61,5 +60,15 @@
   "window.menuBarVisibility": "toggle",
   "workbench.startupEditor": "none",
   "explorer.confirmDragAndDrop": false,
-  "explorer.confirmDelete": false
+  "explorer.confirmDelete": false,
+  "cSpell.enabled": true,
+  "cSpell.language": "en,es",
+  "cSpell.customDictionaries": {
+    "custom-words": {
+      "name": "custom-words",
+      "path": "~/.config/VSCodium/Users",
+      "addWords": true,
+      "scope": "user"
+    }
+  }
 }
