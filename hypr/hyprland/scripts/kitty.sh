@@ -15,7 +15,7 @@ else
 fi
 
 BASE_CONFIG="$HOME/.config/kitty/kitty.conf"
-THEME_FILE="$HOME/.config/kitty/colors_${THEME_TYPE}.conf"
+THEME_FILE="$HOME/.config/kitty/colores_${THEME_TYPE}.conf"
 
 if [ -f "$THEME_FILE" ]; then
     kitty -c "$BASE_CONFIG" -c "$THEME_FILE" "$@"
