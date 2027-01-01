@@ -1,5 +1,24 @@
-local c = require("hyprland/colores")
+-- Paletas y utilidades
+local primario   = require("hyprland/coloresMonitor1")
+local secundario = require("hyprland/coloresMonitor2")
 
+local angulo_borde = 45
+
+local function gradiente(paleta)
+    return {
+        paleta.primary,
+        paleta.secondary,
+        paleta.tertiary,
+        paleta.source_color,
+        paleta.primary,
+    }
+end
+
+local function borde_paleta(paleta)
+    return table.concat(gradiente(paleta), " ") .. " " .. angulo_borde .. "deg " .. paleta.outline_variant
+end
+
+-- Apariencia
 hl.config({
     general = {
         gaps_in = 5,
@@ -9,10 +28,10 @@ hl.config({
 
         col = {
             active_border = {
-                colors = { c.primary, c.secondary, c.tertiary, c.source_color, c.primary },
-                angle = 45,
+                colors = gradiente(primario),
+                angle  = angulo_borde,
             },
-            inactive_border = c.outline_variant,
+            inactive_border = primario.outline_variant,
         },
 
         resize_on_border = false,
@@ -31,7 +50,7 @@ hl.config({
             enabled = true,
             range = 4,
             render_power = 3,
-            color = c.shadow,
+            color = primario.shadow,
         },
 
         blur = {
@@ -47,6 +66,7 @@ hl.config({
     },
 })
 
+-- Curvas
 hl.curve("testLoop",       { type = "bezier", points = { {1, 1},       {1, 1}    } })
 hl.curve("easeOutQuint",   { type = "bezier", points = { {0.23, 1},    {0.32, 1} } })
 hl.curve("easeInOutCubic", { type = "bezier", points = { {0.65, 0.05}, {0.36, 1} } })
@@ -54,8 +74,8 @@ hl.curve("linear",         { type = "bezier", points = { {0, 0},       {1, 1}   
 hl.curve("almostLinear",   { type = "bezier", points = { {0.5, 0.5},   {0.75, 1} } })
 hl.curve("quick",          { type = "bezier", points = { {0.15, 0},    {0.1, 1}  } })
 
+-- Animaciones
 hl.animation({ leaf = "borderangle",   enabled = true, speed = 100,  bezier = "testLoop",     style = "loop" })
-
 hl.animation({ leaf = "global",        enabled = true, speed = 10,   bezier = "default" })
 hl.animation({ leaf = "border",        enabled = true, speed = 5.39, bezier = "easeOutQuint" })
 hl.animation({ leaf = "windows",       enabled = true, speed = 4.79, bezier = "easeOutQuint" })
@@ -73,3 +93,18 @@ hl.animation({ leaf = "workspaces",    enabled = true, speed = 1.94, bezier = "a
 hl.animation({ leaf = "workspacesIn",  enabled = true, speed = 1.21, bezier = "almostLinear", style = "fade" })
 hl.animation({ leaf = "workspacesOut", enabled = true, speed = 1.94, bezier = "almostLinear", style = "fade" })
 hl.animation({ leaf = "zoomFactor",    enabled = true, speed = 7,    bezier = "quick" })
+
+-- Bordes por monitor
+local borde_primario   = borde_paleta(primario)
+local borde_secundario = borde_paleta(secundario)
+
+for i = 1, 10 do
+    local es_primario = (i % 2 == 1)
+    local etiqueta    = es_primario and "primario" or "secundario"
+
+    hl.window_rule({
+        name         = "borde-" .. etiqueta .. "-" .. i,
+        match        = { workspace = tostring(i) },
+        border_color = es_primario and borde_primario or borde_secundario,
+    })
+end
