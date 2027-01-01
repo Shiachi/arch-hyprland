@@ -5,7 +5,7 @@ set = false
 
 [templates.hyprland] 
 input_path = '~/.config/matugen/templates/hyprland-colores.lua'
-output_path = '~/.config/hypr/hyprland/colores.lua'
+output_path = '~/.config/hypr/hyprland/coloresMonitor1.lua'
 
 [templates.waybar]  
 input_path = '~/.config/matugen/templates/colores.css'

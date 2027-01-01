@@ -1,11 +1,15 @@
-# * colores for secondary screen 
-
 [config]
 command = "awww"
 arguments = ["img", "--transition-type", "any", "--transition-fps", "60"]
 set = false
 
-[templates.waybar] #onlyGen _secondary
+
+[templates.hyprland] 
+input_path = '~/.config/matugen/templates/hyprland-colores.lua'
+output_path = '~/.config/hypr/hyprland/coloresMonitor2.lua'
+
+
+[templates.waybar]
 input_path = '~/.config/matugen/templates/colores.css'
 output_path = '~/.config/waybar/themes/colores_secondary.css'
 
