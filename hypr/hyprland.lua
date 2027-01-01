@@ -1,17 +1,16 @@
--- monitor 
+-- Variables y monitores
+require("hyprland/variables")
 require("hyprland/monitor")
 
--- my programs & keybind & input 
-require("hyprland/input")
+-- Apariencia
+require("hyprland/colores")
+require("hyprland/temas")
 
--- misc 
-require("hyprland/misc")
+-- Comportamiento, reglas y atajos
+require("hyprland/general")
+require("hyprland/reglas")
+require("hyprland/atajos")
+require("hyprland/permisos")
 
--- environment variables
-require("hyprland/environment")
-
--- theme
-require("hyprland/theme")
-
--- autostart
-require("hyprland/autostart")
+-- Inicio automático
+require("hyprland/inicio")

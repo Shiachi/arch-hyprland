@@ -1,4 +1,4 @@
-# * Colors for secondary screen 
+# * colores for secondary screen 
 
 [config]
 command = "awww"
@@ -6,9 +6,9 @@ arguments = ["img", "--transition-type", "any", "--transition-fps", "60"]
 set = false
 
 [templates.waybar] #onlyGen _secondary
-input_path = '~/.config/matugen/templates/color.css'
-output_path = '~/.config/waybar/themes/colors_secondary.css'
+input_path = '~/.config/matugen/templates/colores.css'
+output_path = '~/.config/waybar/themes/colores_secondary.css'
 
 [templates.kitty]
-input_path = "~/.config/matugen/templates/kitty-colors.conf"
-output_path = "~/.config/kitty/colors_secondary.conf"
+input_path = "~/.config/matugen/templates/kitty-colores.conf"
+output_path = "~/.config/kitty/colores_secondary.conf"

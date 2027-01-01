@@ -70,5 +70,6 @@
       "addWords": true,
       "scope": "user"
     }
-  }
+  },
+  "ltex.language": "es"
 }

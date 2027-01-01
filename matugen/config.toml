@@ -1,38 +1,37 @@
-# * Colors for primary screen and global settings
 [config]
 command = "awww"
 arguments = ["img", "--transition-type", "any", "--transition-fps", "60"]
 set = false
 
-[templates.hyprland] #onlyGen
-input_path = '~/.config/matugen/templates/hyprland-colors.lua'
-output_path = '~/.config/hypr/hyprland/colors.lua'
+[templates.hyprland] 
+input_path = '~/.config/matugen/templates/hyprland-colores.lua'
+output_path = '~/.config/hypr/hyprland/colores.lua'
 
-[templates.waybar] #onlyGen 
-input_path = '~/.config/matugen/templates/color.css'
-output_path = '~/.config/waybar/themes/colors_primary.css'
+[templates.waybar]  
+input_path = '~/.config/matugen/templates/colores.css'
+output_path = '~/.config/waybar/themes/colores_primary.css'
 post_hook = '~/.config/waybar/scripts/launch.sh'
 
 [templates.kitty]
-input_path = "~/.config/matugen/templates/kitty-colors.conf"
-output_path = "~/.config/kitty/colors_primary.conf"
+input_path = "~/.config/matugen/templates/kitty-colores.conf"
+output_path = "~/.config/kitty/colores_primary.conf"
 post_hook = 'pkill -SIGUSR1 kitty'
 
 [templates.gtk3] 
-input_path = '~/.config/matugen/templates/gtk-colors.css'
-output_path = '~/.config/gtk-3.0/colors.css'
+input_path = '~/.config/matugen/templates/gtk-colores.css'
+output_path = '~/.config/gtk-3.0/colores.css'
 post_hook = "gsettings set org.gnome.desktop.interface gtk-theme \"\"; gsettings set org.gnome.desktop.interface gtk-theme adw-gtk3-{{mode}}; gsettings set org.cinnamon.desktop.default-applications.terminal exec 'kitty'"
 
 [templates.gtk4] 
-input_path = '~/.config/matugen/templates/gtk-colors.css'
-output_path = '~/.config/gtk-4.0/colors.css'
+input_path = '~/.config/matugen/templates/gtk-colores.css'
+output_path = '~/.config/gtk-4.0/colores.css'
 
 [templates.rofi]
-input_path = '~/.config/matugen/templates/rofi-colors.rasi'
-output_path = '~/.config/rofi/colors.rasi'
+input_path = '~/.config/matugen/templates/rofi-colores.rasi'
+output_path = '~/.config/rofi/colores.rasi'
 
 [templates.cava] 
-input_path = '~/.config/matugen/templates/cava-colors.ini'
+input_path = '~/.config/matugen/templates/cava-colores.ini'
 output_path = '~/.config/cava/themes/your-theme'
 post_hook = "sh -c 'pkill -USR1 cava || true'"
 
@@ -41,14 +40,14 @@ input_path = '~/.config/matugen/templates/vscode.json'
 output_path = '~/.config/VSCodium/User/settings.json'
 
 [templates.pywalfox]
-input_path = '~/.config/matugen/templates/pywalfox-colors.json'
-output_path = '~/.cache/wal/colors.json'
+input_path = '~/.config/matugen/templates/pywalfox-colores.json'
+output_path = '~/.cache/wal/colores.json'
 post_hook = 'pywalfox update'
 
 [templates.qt5ct]
-input_path = '~/.config/matugen/templates/qtct-colors.conf'
-output_path = '~/.config/qt5ct/colors/matugen.conf'
+input_path = '~/.config/matugen/templates/qtct-colores.conf'
+output_path = '~/.config/qt5ct/colores/matugen.conf'
 
 [templates.qt6ct]
-input_path = '~/.config/matugen/templates/qtct-colors.conf'
-output_path = '~/.config/qt6ct/colors/matugen.conf'
+input_path = '~/.config/matugen/templates/qtct-colores.conf'
+output_path = '~/.config/qt6ct/colores/matugen.conf'
